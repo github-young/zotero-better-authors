@@ -30,7 +30,7 @@
     "update-deps": "pnpm up"
   },
   "dependencies": {
-    "zotero-plugin-toolkit": "^6.0.0"
+    "zotero-plugin-toolkit": "^7.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
